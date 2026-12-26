@@ -1,0 +1,1 @@
+{"name":"amarimono-shokudo","private":true,"type":"module","scripts":{"test":"node --test","sim":"node tools/simulate.js"}}
